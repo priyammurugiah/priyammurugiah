@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Priya Alagu Dharshini 👋
 
-<!--
-**priyammurugiah/priyammurugiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI Engineer | Data Scientist
 
-Here are some ideas to get you started:
+I am an AI Engineer and Data Scientist with 5+ years of experience building Machine Learning, Generative AI, Agentic AI, and data-driven solutions using Python, SQL, AWS, and LLM technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Expertise
+
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Agentic AI
+- RAG Applications
+- LangChain
+- LangGraph
+- AWS Bedrock
+- AWS SageMaker
+- Pinecone
+- OpenSearch
+- Docker
+- MLflow
+- Power BI
+
+## Experience
+
+### Data Scientist / AI Engineer
+EBOT TECHNOSOFT | Pune
+
+- Developed RAG applications
+- Built enterprise chatbots
+- Developed Agentic AI workflows
+- Built demand forecasting systems
+
+## Education
+
+- M.Sc. Computer Science
+- B.Sc. Computer Science
+
+## Contact
+
+Email: priyammurugiah@gmail.com
